@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="KONVERSI NILAI"
+            android:textColor="@color/purple_700"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            android:layout_margin="16dp"
+            android:src="@drawable/logos_small" />
+
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Nama Mahasiswa"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/etTugas"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Nilai Tugas"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etKehadiran"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Nilai Kehadiran"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etUts"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Nilai UTS"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etUas"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Nilai UAS"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnHitung"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="HITUNG" />
+    </LinearLayout>
+</ScrollView>

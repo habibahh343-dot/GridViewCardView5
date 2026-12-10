@@ -1,0 +1,13 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="8dp" android:text="Profil Pegawai" android:textColor="@color/purple_500" android:textSize="18sp"/>
+<EditText android:id="@+id/edNamaPegawai" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Nama Pegawai" android:inputType="text" android:drawableStart="@drawable/ic_person" android:drawablePadding="8dp"/>
+<EditText android:id="@+id/edAlamat" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Alamat" android:inputType="text" android:drawableStart="@drawable/ic_email" android:drawablePadding="8dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Jenis Kelamin"/>
+<RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content"><RadioButton android:id="@+id/rbPria" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pria"/><RadioButton android:id="@+id/rbWanita" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Wanita"/></RadioGroup>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Agama"/>
+<Spinner android:id="@+id/spAgama" android:layout_width="match_parent" android:layout_height="wrap_content" android:entries="@array/agama"/>
+<EditText android:id="@+id/edUmur" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Umur" android:inputType="numberDecimal" />
+<Button android:id="@+id/btnKirim" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="KIRIM"/>
+</LinearLayout>
+</ScrollView>

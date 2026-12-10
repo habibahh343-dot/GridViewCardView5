@@ -1,0 +1,70 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="8dp" android:text="STMIK HTP" android:textColor="#FF5722" android:textSize="18sp"/>
+<ImageView android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center" android:layout_marginBottom="16dp" android:src="@drawable/logos_small"/>
+<GridLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:columnCount="3">
+<androidx.cardview.widget.CardView android:id="@+id/cvGaji" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gaji Pegawai" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView android:id="@+id/cvPetunjuk" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_umbrella"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Petunjuk Aplikasi" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_party"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tentang Aplikasi" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView android:id="@+id/cvProfil" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_person"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Profil Pegawai" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView android:id="@+id/cvNilai" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_spa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+<androidx.cardview.widget.CardView  android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:layout_margin="4dp" app:cardElevation="2dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="4dp">
+<ImageView android:layout_width="56dp" android:layout_height="56dp" android:src="@drawable/ic_deck"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai Mahasiswa" android:textSize="11sp"/>
+</LinearLayout></androidx.cardview.widget.CardView>
+</GridLayout>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="8dp" android:text="www.stmikhtp.ac.id" android:textColor="#FF5722" android:textSize="18sp"/>
+
+</LinearLayout>
+</ScrollView>
